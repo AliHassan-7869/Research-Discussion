@@ -1,0 +1,14 @@
+agno
+streamlit
+python-dotenv
+packaging
+duckduckgo-search
+fastapi
+uvicorn
+arxiv
+groq
+openai
+sqlalchemy
+pgvector
+psycopg[binary]
+pypdf
